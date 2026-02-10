@@ -1,6 +1,6 @@
 {
     "appconfiguration": {
-        "app_name": "Mighty Web",
+        "app_name": "Mighty Web ",
         "url": "https:\/\/meetmighty.com\/mighty-intro\/mighty-web-intro\/",
         "appLanuguage": "en",
         "isJavascriptEnable": "true",
@@ -52,12 +52,10 @@
         "facebookUrl": "https:\/\/www.facebook.com\/",
         "callNumber": "9876543210",
         "snapchat": "https:\/\/www.snapchat.com\/",
-        "skype": "https:\/\/teams.live.com\/l\/invite\/FEAGvTzem5ryBenfQo",
+        "skype": "https:\/\/www.skype.com\/en\/",
         "messenger": "https:\/\/www.messenger.com\/",
         "youtube": "https:\/\/www.youtube.com\/",
-        "isShowAbout": "true",
-        "copyright": "Copyright 2025 Meetmighty",
-        "description": "Convert Your Website To An App."
+        "isShowAbout": "true"
     },
     "onesignal_configuration": {
         "app_id": "xxxxx",
@@ -71,8 +69,8 @@
         "title_color": "#ffffff",
         "enable_logo": "true",
         "enable_background": "false",
-        "splash_logo_url": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/splash_logo.png",
-        "splash_background_url": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/splash_background.png"
+        "splash_logo_url": "http:\/\/localhost\/web\/upload\/splash_logo.png",
+        "splash_background_url": "http:\/\/localhost\/web\/upload\/splash_background.png"
     },
     "exitpopup_configuration": {
         "title": "Do you want to exit at this moment? ",
@@ -89,8 +87,8 @@
             "id": "1",
             "title": "Google",
             "type": "sidedrawer",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/menu\/default.png",
-            "url": "https:\/\/www.google.com\/",
+            "image": "http:\/\/localhost\/web\/upload\/menu\/default.png",
+            "url": "https:\/\/www.google.com",
             "status": "1",
             "parent_id": "0",
             "children": []
@@ -349,7 +347,7 @@
                 "image": "ic_qr_code.png",
                 "type": "event",
                 "url": null,
-                "status": "1",
+                "status": "0",
                 "created_at": "2022-07-25 05:10:36",
                 "updated_at": null
             }
@@ -360,14 +358,14 @@
             "id": "1",
             "title": "Mighty Web",
             "subtitle": "MightyWeb app is used to convert your Website to Application Mobile",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/walkthrough\/default.png",
+            "image": "http:\/\/localhost\/web\/upload\/walkthrough\/default.png",
             "status": "1"
         },
         {
             "id": "2",
             "title": "Theme Style",
             "subtitle": "Mighty Web holds stunning options of Theme styles that you can apply to your mobile app to define your app better.",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/walkthrough\/default.png",
+            "image": "http:\/\/localhost\/web\/upload\/walkthrough\/default.png",
             "status": "1"
         }
     ],
@@ -375,28 +373,28 @@
         {
             "id": "1",
             "title": "Search",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/floatingbutton\/ic_search.png",
+            "image": "http:\/\/localhost\/web\/upload\/floatingbutton\/ic_search.png",
             "url": "https:\/\/www.google.com\/",
             "status": "1"
         },
         {
             "id": "2",
             "title": "Message",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/floatingbutton\/ic_message.png",
+            "image": "http:\/\/localhost\/web\/upload\/floatingbutton\/ic_message.png",
             "url": "https:\/\/www.google.com\/",
             "status": "1"
         },
         {
             "id": "3",
             "title": "Share",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/floatingbutton\/ic_share.png",
+            "image": "http:\/\/localhost\/web\/upload\/floatingbutton\/ic_share.png",
             "url": "https:\/\/www.google.com\/",
             "status": "1"
         },
         {
             "id": "4",
             "title": "Home",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/floatingbutton\/ic_home.png",
+            "image": "http:\/\/localhost\/web\/upload\/floatingbutton\/ic_home.png",
             "url": "https:\/\/www.google.com\/",
             "status": "1"
         }
@@ -405,28 +403,28 @@
         {
             "id": "1",
             "title": "Home",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/tabs\/ic_home.png",
+            "image": "http:\/\/localhost\/web\/upload\/tabs\/ic_home.png",
             "url": "https:\/\/www.google.com\/",
             "status": "1"
         },
         {
             "id": "2",
             "title": "Search",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/tabs\/ic_search.png",
+            "image": "http:\/\/localhost\/web\/upload\/tabs\/ic_search.png",
             "url": "https:\/\/www.google.com\/",
             "status": "1"
         },
         {
             "id": "3",
             "title": "Profile",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/tabs\/ic_profile.png",
+            "image": "http:\/\/localhost\/web\/upload\/tabs\/ic_profile.png",
             "url": "https:\/\/www.google.com\/",
             "status": "1"
         },
         {
             "id": "4",
             "title": "Wishlist",
-            "image": "https:\/\/apps.meetmighty.com\/mightyweb\/upload\/tabs\/ic_heart.png",
+            "image": "http:\/\/localhost\/web\/upload\/tabs\/ic_heart.png",
             "url": "https:\/\/www.google.com\/",
             "status": "1"
         }

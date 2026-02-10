@@ -10,7 +10,7 @@
             <div class="col-lg-6 text-right">
                 <span class="mr-1">
                     Copyright
-                    <?php date('Y')?>© <a href="#" class="">MightyWeb</a>
+                    <?php date('Y')?>© <a href="#" class="">HBN App</a>
                     All Rights Reserved.
                 </span>
             </div>
